@@ -1,0 +1,8 @@
+
+{
+  "name": "GK SmartHemo",
+  "description": "GK SmartHemo is a healthcare diagnostic system that uses AI to analyze medical test strips from camera images, providing quick, accessible results and capturing patient details.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
