@@ -1,4 +1,4 @@
-import calibrationDataset from "@assets/calibration_dataset (7)_1759242172948.json";
+import calibrationDataset from "@assets/calibration_dataset.json";
 
 export interface CalibrationDataPoint {
   id: string;
